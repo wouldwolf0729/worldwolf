@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>狼人殺 — 維基風資訊頁（示範）</title>
+  <style>
+    /* 基本版面與維基風格 */
+    :root{--maxw:980px;--muted:#6a6a6a;--border:#d7d7d7}
+    html,body{height:100%;margin:0;background:#f6f7f8;color:#111;font-family:Georgia, "Times New Roman", serif;}
+    .container{max-width:var(--maxw);margin:28px auto;padding:24px;background:#fff;border:1px solid var(--border);box-shadow:0 1px 0 rgba(0,0,0,0.04)}
+    h1{font-size:28px;margin:0 0 8px}
+    .subtitle{color:var(--muted);font-size:14px;margin-bottom:14px}
+
+    /* 目錄與內文 */
+    .toc{float:left;width:230px;margin-right:22px;padding:14px;border:1px solid var(--border);background:#fbfbfb}
+    .toc h2{font-size:14px;margin:0 0 8px}
+    .toc ul{padding-left:18px;margin:0;font-size:14px}
+
+    .content{overflow:hidden}
+    .lead{font-size:15px;line-height:1.6;margin-bottom:14px}
+    section{margin-bottom:20px}
+    section h2{font-size:18px;border-bottom:1px solid var(--border);padding-bottom:6px}
+    p{line-height:1.7;color:#222}
+
+    /* 右側資訊盒（infobox） */
+    .infobox{float:right;width:260px;margin-left:22px;padding:10px;border:1px solid var(--border);background:#fbfbfb;font-size:13px}
+    .infobox img{max-width:100%;display:block;margin-bottom:8px}
+    .infobox .label{font-weight:bold;margin-top:6px}
+
+    /* 表格、列表 */
+    table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+    table td,table th{border:1px solid var(--border);padding:6px}
+    ul.role-list{columns:2;-webkit-columns:2;column-gap:24px}
+
+    /* 小工具 */
+    .tools{margin-top:8px;font-size:13px}
+    .btn{display:inline-block;padding:6px 10px;border:1px solid var(--border);background:#fff;font-size:13px;text-decoration:none;color:#111;border-radius:3px}
+
+    /* 響應式 */
+    @media(max-width:900px){.toc,.infobox{float:none;width:auto;margin:0 0 12px}.container{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="container" id="page">
+    <h1 id="title">狼人殺</h1>
+    <div class="subtitle">分類：社交推理桌遊 / 玩家互動 / 派對遊戲</div>
+
+    <div class="toc" aria-label="目錄">
+      <h2>目錄</h2>
+      <nav id="tocList">
+        <!-- 由 JS 動態產生 -->
+      </nav>
+      <div class="tools">
+        <a class="btn" id="toggleToc">折疊目錄</a>
+        <a class="btn" id="printBtn">列印此頁</a>
+      </div>
+    </div>
+
+    <div class="infobox" role="complementary" aria-label="資訊框">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Wasd_icon.png" alt="示意圖（替代）" />
+      <div class="label">遊戲名稱</div>
+      狼人殺
+      <div class="label">玩家人數</div>
+      6–20 人（依變體不同）
+      <div class="label">關鍵元素</div>
+      社交推理、秘密角色、討論與投票
+      <div class="label">首次出現</div>
+      1997 年（派對遊戲原型）
+      <div class="label">常見變體</div>
+      經典模式 / 高級角色 / 網路版
+    </div>
+
+    <div class="content">
+      <p class="lead">狼人殺是一種以社交推理解謎為核心的多人聚會遊戲。玩家被分配不同的隱藏角色，主要分為資訊不對稱的兩方：少數的狼人成員（秘密陣營）與多數的村民陣營。遊戲透過「夜間行動」與「白天討論」交替進行，目標為找出對方陣營並將其淘汰。</p>
+
+      <section id="overview">
+        <h2>概述</h2>
+        <p>遊戲分為輪次（通常稱為「白天 / 黑夜」或「日夜」）。夜間時擁有特殊能力的角色會在不公開的狀態下執行動作；白天則由所有玩家公開討論並投票淘汰疑似敵方成員。遊戲在任一陣營達成勝利條件時結束。</p>
+      </section>
+
+      <section id="roles">
+        <h2>角色</h2>
+        <p>角色設計是狼人殺豐富變化的主要來源，不同角色帶來不同資訊流與推理空間。下列為常見基本角色：</p>
+        <ul class="role-list">
+          <li><strong>村民</strong>：無特殊能力，需透過發言推理。</li>
+          <li><strong>預言家</strong>：每夜可查驗一名玩家陣營。</li>
+          <li><strong>獵人</strong>：被淘汰時可指定一名玩家同歸於盡（替代規則存在）。</li>
+          <li><strong>守衛</strong>：可每夜保護一人免於被殺（通常不可連續守同一人）。</li>
+          <li><strong>狼人</strong>：夜間集體選擇要淘汰的目標。</li>
+          <li><strong>白痴 / 傻瓜</strong>：被投票淘汰時有特殊條款（例如保留身分但失去話語權）。</li>
+        </ul>
+      </section>
+
+      <section id="rules">
+        <h2>基本規則（示例）</h2>
+        <ol>
+          <li>分配角色，主持人（GM）熟悉所有角色與勝利條件。</li>
+          <li>夜間：特殊角色依序秘密行動（例如：狼人先行，預言家查人，守衛守人）。</li>
+          <li>白天：公開討論，最後進行投票，票數最多者出局。</li>
+          <li>若遊戲中任一陣營消滅對方或達成特殊勝利條件，即刻結束。主持人宣布勝利陣營。</li>
+        </ol>
+      </section>
+
+      <section id="strategy">
+        <h2>策略要點</h2>
+        <p>村民應注意發言順序、投票趨勢與夜間行為可能透露的線索；狼人則需協調夜間行動與白天話術以混淆視聽。高階角色（例如第七人）的加入會大幅改變平衡與策略。</p>
+      </section>
+
+      <section id="history">
+        <h2>歷史與文化影響</h2>
+        <p>狼人殺的核心機制源自早期的社交詐術遊戲（例如《暗殺者》與《微笑殺手》），在1990 年代末與 2000 年代透過桌遊社群與網路論壇擴散，後來出現大量本地化規則與線上版本，成為熱門聚會與直播內容題材。</p>
+      </section>
+
+      <section id="references">
+        <h2>參考與延伸閱讀</h2>
+        <p>（此為示範頁面 — 正式文獻請參照遊戲設計、社會心理學與行為科學領域的原始資料）</p>
+      </section>
+
+    </div> <!-- content -->
+
+    <div style="clear:both"></div>
+  </div>
+
+  <script>
+    // 自動產生目錄
+    (function(){
+      const sections = document.querySelectorAll('section');
+      const toc = document.getElementById('tocList');
+      const ul = document.createElement('ul');
+      sections.forEach(s=>{
+        const h = s.querySelector('h2');
+        if(!h) return;
+        const id = s.id || h.textContent.trim().toLowerCase().replace(/\s+/g,'-');
+        h.id = id;
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = '#'+id;
+        a.textContent = h.textContent;
+        a.addEventListener('click', (e)=>{e.preventDefault(); document.getElementById(id).scrollIntoView({behavior:'smooth'}); history.replaceState(null,'', '#'+id)});
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+      toc.appendChild(ul);
+
+      // 折疊目錄
+      const toggle = document.getElementById('toggleToc');
+      let collapsed = false;
+      toggle.addEventListener('click', ()=>{
+        collapsed = !collapsed;
+        document.querySelector('.toc ul').style.display = collapsed ? 'none' : '';
+        toggle.textContent = collapsed ? '展開目錄' : '折疊目錄';
+      });
+
+      // 列印按鈕
+      document.getElementById('printBtn').addEventListener('click', ()=>window.print());
+
+      // 從 hash 導覽（載入時）
+      if(location.hash){
+        const el = document.querySelector(location.hash);
+        if(el) setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),200);
+      }
+    })();
+  </script>
+</body>
+</html>
